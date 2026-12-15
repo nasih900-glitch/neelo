@@ -21,6 +21,12 @@ function phoneOffer() {
   return 'http://' + parts[1] + ':8473/neelo-setup/' + parts[2];
 }
 
+// Compatibility with the previous iPhone release. Build 14 and later
+// send the fixed HTTPS page only, without a fragment or local file request.
+const previous = {
+  name: 'Neelo-Desk-Setup-2.2-build13.exe',
+  digest: "172998e61c9429f450dbb69bbad9c2e66117775f7788b03715f09b8993baeb1e"
+};
 async function verifiedPackage(address, signal) {
   const response = await fetch(address, {
     mode: 'cors', credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer',
@@ -48,7 +54,7 @@ async function verifiedPackage(address, signal) {
   if (offset !== size) throw new Error('Incomplete transfer');
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
   const actual = Array.from(digest, n => n.toString(16).padStart(2, '0')).join('');
-  if (actual !== document.querySelector('#checksum').textContent.trim()) throw new Error('File mismatch');
+  if (actual !== previous.digest) throw new Error('File mismatch');
   return new Blob([bytes], {type: 'application/octet-stream'});
 }
 
@@ -111,6 +117,11 @@ if (phone) {
   document.querySelector('.start').hidden = true;
   document.querySelector('.safety').hidden = true;
 } else if (offer) {
+  download.href = new URL('./' + previous.name, location.href).href;
+  document.querySelector('#installer-name').textContent = previous.name;
+  document.querySelector('#checksum').textContent = previous.digest;
+  document.querySelector('.eyebrow').textContent = 'Windows 10 & 11 · x64 · 2.2 · Build 13';
+  document.title = 'Neelo Desk for Windows · Build 13';
   enableTransfer(offer);
 } else {
   download.addEventListener('click', () => {
