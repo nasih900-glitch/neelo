@@ -1,11 +1,11 @@
 .desk-link,.buttons>*{
   display:inline-flex;align-items:center;justify-content:center;min-height:48px;
-  color:#123f37;background:#fffaf0;border:1px solid transparent;border-radius:32px;
+  color:#1C2B22;background:#F4F8F2;border:1px solid transparent;border-radius:32px;
   text-decoration:none;padding:10px 22px;font:600 1rem/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer
 }
 .desk-link{margin-top:1.25rem}
-.desk-link:hover,.buttons>*:hover{background:#fbe2c5;color:#123f37}
-.desk{color:#fffbf1;background:linear-gradient(90deg,#0c3732 0%,#123f37ee 31%,#0b372a73 74%,#1639311c),url(./dawn.png) center 48%/cover;padding:clamp(24px,5vw,46px);border-radius:24px}
+.desk-link:hover,.buttons>*:hover{background:#DCE9DA;color:#1C2B22}
+.desk{color:#F4F8F2;background:linear-gradient(125deg,#1C2B22 0%,#213328 55%,#2D4436 100%);padding:clamp(24px,5vw,46px);border-radius:24px}
 .eyebrow{font-size:.85rem;font-weight:600;letter-spacing:.03em;color:#ffdec1}
 .desk h1{font-size:clamp(2.7rem,6.2vw,4.2rem);margin:14px 0}
 .desk p{max-width:41ch;line-height:1.55;text-shadow:0 1px 7px #0a291f}
@@ -40,11 +40,11 @@
 }
 
 .setup .desk #get[aria-disabled="true"]{cursor:progress}
-.qr-card{display:flex;align-items:center;gap:18px;margin-top:1.25rem;padding:16px 18px;border-radius:16px;background:#fffaf0;color:#123f37;border:1px solid #d2dbd4;max-width:48ch}
-.qr-card img{width:128px;height:128px;flex:0 0 auto;border-radius:10px;background:#fff;border:1px solid #d2dbd4;padding:4px}
-.qr-card h3{margin:0 0 6px;font-size:1.02rem;color:#0e3d36}
-.qr-card p{margin:0 0 6px;font-size:.9rem;line-height:1.45;color:#354d44;text-shadow:none}
-.qr-card code{font-size:.86rem;background:#e8efe9;padding:2px 6px;border-radius:6px;color:#0e3d36}
+.qr-card{display:flex;align-items:center;gap:18px;margin-top:1.25rem;padding:16px 18px;border-radius:16px;background:#F4F8F2;color:#1C2B22;border:1px solid #C7D4C3;max-width:48ch}
+.qr-card img{width:128px;height:128px;flex:0 0 auto;border-radius:10px;background:#fff;border:1px solid #C7D4C3;padding:4px}
+.qr-card h3{margin:0 0 6px;font-size:1.02rem;color:#1C2B22}
+.qr-card p{margin:0 0 6px;font-size:.9rem;line-height:1.45;color:#42554A;text-shadow:none}
+.qr-card code{font-size:.86rem;background:#DCE9DA;padding:2px 6px;border-radius:6px;color:#1C2B22}
 @media(max-width:590px){
   .qr-card{flex-direction:column;align-items:flex-start}
   .qr-card img{width:168px;height:168px}

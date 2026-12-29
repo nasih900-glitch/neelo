@@ -4,7 +4,7 @@ const qrCard = document.querySelector('#qr-card');
 const hint = document.querySelector('#hint');
 const download = document.querySelector('#get');
 const url = new URL('./w', location.href).href;
-const data = {title: 'Neelo Desk for Windows', url};
+const data = {title: 'Nilofer Desk for Windows', url};
 const phone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
   (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
@@ -23,7 +23,7 @@ const original = phone ? 'Share or open nasih900-glitch.github.io/neelo/w on you
 hint.textContent = original;
 hint.setAttribute('aria-live', 'polite');
 if (phone) {
-  document.querySelector('#intro').textContent = 'Send this short link to your Windows PC to download Neelo Desk.';
+  document.querySelector('#intro').textContent = 'Send this short link to your Windows PC to download Nilofer Desk.';
   shareButton.textContent = shareAvailable ? 'Share short link' : 'Copy short link';
   shareButton.hidden = false;
   download.hidden = true;
