@@ -1,6 +1,5 @@
 'use strict';
 const shareButton = document.querySelector('#share');
-const qrButton = document.querySelector('#show-qr');
 const qrCard = document.querySelector('#qr-card');
 const hint = document.querySelector('#hint');
 const download = document.querySelector('#get');
@@ -20,23 +19,18 @@ try {
 } catch {
   shareAvailable = false;
 }
-const original = phone ? 'Scan the QR with your Windows laptop Camera, or share the short link.' : hint.textContent;
+const original = phone ? 'Share or open nasih900-glitch.github.io/neelo/w on your Windows PC.' : hint.textContent;
 hint.textContent = original;
 hint.setAttribute('aria-live', 'polite');
 if (phone) {
-  document.querySelector('#intro').textContent = 'Scan with your laptop Camera or send this short link to your Windows PC.';
+  document.querySelector('#intro').textContent = 'Send this short link to your Windows PC to download Neelo Desk.';
   shareButton.textContent = shareAvailable ? 'Share short link' : 'Copy short link';
   shareButton.hidden = false;
   download.hidden = true;
-  qrButton.hidden = true;
-  qrCard.hidden = false;
+  if (qrCard) qrCard.hidden = true;
   document.querySelector('.start').hidden = true;
   document.querySelector('.safety').hidden = true;
 } else {
-  qrButton.addEventListener('click', () => {
-    qrCard.hidden = !qrCard.hidden;
-    qrButton.textContent = qrCard.hidden ? 'Scan on Windows Camera' : 'Hide QR code';
-  });
   download.addEventListener('click', () => {
     hint.textContent = 'Once Neelo-Desk-Setup-2.4-build18.exe downloads, open it and choose Install.';
   });
