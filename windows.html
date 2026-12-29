@@ -20,8 +20,17 @@
 <div class="buttons">
 <a id="get" href="./Neelo-Desk-Setup-2.4-build18.exe" download>Download for Windows</a>
 <button id="share" type="button" hidden>Share link</button>
+<button id="show-qr" type="button">Scan on Windows Camera</button>
 </div>
 <p class="hint" id="hint" role="status">62 MB · Native Windows desktop app (no WebView)</p>
+<div class="qr-card" id="qr-card" hidden>
+<img src="./qr-get.svg" alt="QR code to download Neelo Desk for Windows">
+<div>
+<h3>Scan with Windows Camera</h3>
+<p>Open the <b>Camera</b> app on your Windows laptop, switch to <b>Barcode / QR</b>, and point it at this code to download directly — no typing or copying.</p>
+<p>Short link: <code>nasih900-glitch.github.io/neelo/w</code></p>
+</div>
+</div>
 <label id="fallback" hidden>Copy this setup link<input readonly type="url" id="url"></label>
 </div>
 <p class="safety"><strong>Native Windows preview</strong> · Self-contained native WPF application (not a web wrapper). This installer is unsigned; keep Windows security settings on. Upgrading from Build 17 removes legacy WebView files while keeping your saved notebook.</p>
@@ -34,7 +43,7 @@
 </ol></section>
 <section><h2>Need help?</h2>
 <details><summary>Where is the download in Neelo?</summary><p>On iPhone, open <b>Notebook</b> and tap the laptop icon. If already paired, expand <b>Reconnect or set up a laptop</b>. Choose <b>Send over Wi-Fi</b>. Keep that screen open and type the address into Edge on your laptop. Check that you reach <b>nasih900-glitch.github.io</b> before you choose <b>Download for Windows</b>. The address expires after five minutes. You can also use <b>Share setup link</b> to send this page to yourself. Your laptop needs internet to download the installer. Setup never shares notes or pairs your devices.</p></details>
-<details><summary>Already using Build 17?</summary><p>Back up your notebook and close Desk before updating. Keep the same Windows account. Build 18 upgrades in place cleanly, removes legacy WebView2 files, and preserves your existing <code>notebook.db</code>, photos, and iPhone pairing.</p></details>
+<details><summary>Already using Build 17?</summary><p>Back up your notebook and close Desk before updating. Keep the same Windows account. Build 18 upgrades in place cleanly, removes legacy WebView2 files, and preserves your existing <code>notebook.db</code>, photos, and iPhone pairing.</p><p>If you previously pinned or opened an older copy and still see WebView, uninstall <b>Neelo Desk</b> in Windows <b>Settings → Apps</b>, delete any old <code>Neelo-Desk-Setup-2.3-build17.exe</code> in <b>Downloads</b>, hard-refresh this page (<code>Ctrl+F5</code>), and run <code>Neelo-Desk-Setup-2.4-build18.exe</code> (62 MB).</p></details>
 <details><summary>What is in Build 18?</summary>
 <p>Build 18 is a native Windows <b>.NET 8 WPF</b> desktop application — it opens directly into its own window without Edge WebView2 or a browser fallback.</p>
 <p>Use the split-pane desk to read Malayalam passages in <code>Nirmala UI</code> beside your English working draft, expand offline <b>Olam &amp; Mlmorph</b> word meanings, open PDF or TXT theory articles locally, and jump cleanly with <code>Ctrl+S</code>, <code>Ctrl+K</code>, <code>Ctrl+Enter</code> (Focus mode), and <code>Ctrl+1/2/3</code>.</p>
@@ -46,7 +55,7 @@
 <details><summary>Where does my work go?</summary><p>This website provides the installer. Your laptop and iPhone exchange saved notes, drafts, photos and numbered scans directly over local Wi-Fi while both apps are open. Imported PDFs stay on their original device.</p><p>Open <b>Recovery</b> for the last three versions of edited/deleted items or enable DPAPI-protected automatic <b>Encrypted backups</b> (<code>.neelobackup</code>). Save your recovery key separately.</p></details>
 <details><summary>System requirements and file details</summary>
 <p>Requires 64-bit Windows 10 or Windows 11 (x64). Everything needed to run Neelo Desk — including the desktop UI, local storage &amp; sync engine, offline Malayalam dictionaries, PDF reader, and OCR model — is self-contained inside the installer. No browser runtime or separate .NET install is required.</p>
-<p>The SHA-256 checksum for this setup file is <code id="checksum">8ec6a322175506da429c1f3e5cfc03f959d91ccb21fb1f6ce7bc2964de3bea9b</code></p>
+<p>The SHA-256 checksum for this setup file is <code id="checksum">3bac36dfa1249a47fb222c6c85d54f603fa6a3c668b40884b1608bd4f081e1bf</code></p>
 </details></section>
 </main><footer><span>© 2026 Mohammed Nasih</span><a href="./privacy.html">Privacy policy</a></footer>
 </body></html>

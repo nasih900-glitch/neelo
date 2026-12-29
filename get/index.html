@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download Neelo Desk for Windows</title>
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../reading.css">
+<link rel="stylesheet" href="../windows.css">
+</head>
+<body class="setup">
+<header><a href="../" class="brand"><img src="../icon.png" alt="">Neelo</a><nav><a href="../windows.html">Setup guide</a><a href="../privacy.html">Privacy policy</a></nav></header>
+<main>
+<div class="desk">
+<div class="eyebrow">Windows 10 &amp; 11 · x64 · 2.4 · Build 18</div>
+<h1>Neelo Desk</h1>
+<p id="get-status">Starting your Windows installer download automatically…</p>
+<div class="buttons">
+<a id="direct-get" href="../Neelo-Desk-Setup-2.4-build18.exe" download>Download for Windows</a>
+<a href="../windows.html">Setup guide</a>
+</div>
+<p class="hint" id="get-hint">62 MB · Native Windows desktop app (no WebView)</p>
+</div>
+</main>
+<script>
+'use strict';
+const phone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (phone) {
+  location.replace('../windows.html');
+} else {
+  const link = document.querySelector('#direct-get');
+  setTimeout(() => { link.click(); }, 150);
+  document.querySelector('#get-hint').textContent =
+    'If the download did not start, choose Download for Windows above, then open Neelo-Desk-Setup-2.4-build18.exe.';
+}
+</script>
+</body>
+</html>
